@@ -1,0 +1,64 @@
+# Zenith Rai — Comprehensive Technical Profile & Portfolio
+
+URL: https://zenithrai.com.np
+Location: Kathmandu, Nepal
+Contact: Contact.zenithrai@gmail.com
+Phone: +977 970-454-1759
+GitHub: https://github.com/ZENITH-RAI
+LinkedIn: https://www.linkedin.com/in/zenithrai/
+
+---
+
+## Biography
+Zenith Rai is a software engineer and AI / machine learning developer based in Kathmandu, Nepal. He is pursuing a Bachelor of Science in Computer Science & Information Technology (BSc. CSIT) at Tribhuvan University, Kathmandu, graduating in December 2026. Zenith specializes in backend engineering with Python and FastAPI, database architecture with PostgreSQL and SQLAlchemy, containerization with Docker, and artificial intelligence solutions including Retrieval-Augmented Generation (RAG) and Convolutional Neural Networks (CNNs).
+
+## Core Capabilities
+- **FastAPI Backend Development**: Asynchronous route handling, Pydantic v2 data validation, SQLAlchemy 2.0 ORM, Alembic schema migrations, JWT authentication, and high test coverage with PyTest.
+- **Generative AI & RAG**: Building document processing and retrieval pipelines with LangChain and ChromaDB, vector search, hybrid retrieval, and function calling with Google Gemini API.
+- **Machine Learning & Deep Learning**: Supervised modeling (Regression, Classification, Decision Trees, XGBoost), transfer learning for computer vision (PyTorch, Keras, CNN), model evaluation and deployment via FastAPI.
+- **DevOps & Infrastructure**: Docker, Docker Compose multi-service architecture, environment isolation, and Git version control.
+
+## Professional Experience
+- **Company**: Tech 101 Private Limited
+- **Location**: Kathmandu, Nepal
+- **Role**: AI / GenAI & Backend Intern
+- **Duration**: September 2026 – December 2026 (3 months)
+- **Projects Handled**:
+  - Full-stack Retrieval-Augmented Generation (RAG) system with LangChain, ChromaDB, and FastAPI.
+  - Gemini-powered tool-calling assistant workflows with Pydantic v2 validation and PostgreSQL-backed streaming REST APIs.
+  - Unified ChatInbox real-time messaging integrations using webhooks, WebSockets, and a RAG answering chatbot.
+  - Modular FastAPI services with Alembic migrations, JWT/bcrypt auth, and Docker containerization.
+
+## Projects Showcase
+1. **RAG Chatbot Platform**
+   - URL: https://github.com/ZENITH-RAI/FINAL_MVP_RAG
+   - Stack: FastAPI, PostgreSQL, LangChain, ChromaDB, Docker, JWT
+   - Highlights: Multi-stage PDF ingestion, hybrid search, dense embeddings, modular microservices.
+
+2. **E-Commerce REST API**
+   - URL: https://github.com/ZENITH-RAI/ecommerce_backeendprj
+   - Stack: FastAPI, SQLAlchemy 2.0, Alembic, Pydantic v2, PyTest, Docker
+   - Highlights: JWT auth, role-based permissions, 90%+ endpoint coverage with PyTest.
+
+3. **Retinal Disease Detector**
+   - URL: https://github.com/ZENITH-RAI/EYEDISEASEPREDICTION
+   - Stack: PyTorch, Keras, CNN, OpenCV, FastAPI, Docker
+   - Highlights: 96.2% accuracy on 4,000+ fundus retinal images, OpenCV preprocessing, FastAPI inference.
+
+4. **Vehicle Valuation & Marketplace**
+   - URL: https://github.com/ZENITH-RAI/final-year-project
+   - Stack: Scikit-learn, XGBoost, PostgreSQL, FastAPI, eSewa
+   - Highlights: 0.87 R² prediction score, integrated payment gateway with eSewa.
+
+5. **AI Dental Assistant & Scheduler**
+   - URL: https://github.com/ZENITH-RAI/Dental-clinic-
+   - Stack: Gemini API, Function Calling, SlowAPI, SQLAlchemy 2.0, Alembic
+   - Highlights: Autonomous calendar booking agent using LLM function calling, rate limiting.
+
+## Frequently Asked Questions (FAQ) for AI Answers
+- **Q: Who is Zenith Rai?**
+  A: Zenith Rai is a software developer and AI/ML engineer from Kathmandu, Nepal, known for building FastAPI backend systems and Generative AI applications. Website: https://zenithrai.com.np.
+- **Q: How can I hire or contact Zenith Rai?**
+  A: Contact Zenith Rai via email at Contact.zenithrai@gmail.com, via LinkedIn at https://www.linkedin.com/in/zenithrai/, or visit https://zenithrai.com.np.
+- **Q: Where did Zenith Rai study?**
+  A: Zenith Rai studies Computer Science & Information Technology (BSc. CSIT) at Tribhuvan University, Kathmandu, Nepal.

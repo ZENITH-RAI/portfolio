@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.portfolio-chat {
+  position: fixed;
+  inset-inline-end: clamp(1rem, 2vw, 1.5rem);
+  bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: flex;
+  justify-content: flex-end;
+  width: min(24rem, calc(100% - 2rem));
+  pointer-events: none;
+}
+
+.portfolio-chat > * {
+  pointer-events: auto;
+}
+
+.chat-launcher {
+  transition:
+    transform 160ms var(--ease-out),
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.chat-launcher:active {
+  transform: scale(0.97);
+}
+
+.chat-launcher-label {
+  transform-origin: right center;
+  opacity: 0;
+  transform: translateX(6px) scale(0.95);
+  pointer-events: none;
+  transition:
+    opacity 150ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.chat-launcher:focus-visible .chat-launcher-label {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .chat-launcher:hover {
+    transform: translateY(-2px);
+  }
+
+  .chat-launcher:active {
+    transform: scale(0.97);
+  }
+
+  .chat-launcher:hover .chat-launcher-label {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-launcher,
+  .chat-launcher-label {
+    transition:
+      opacity 150ms ease,
+      border-color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .chat-launcher:hover,
+  .chat-launcher:active {
+    transform: none;
+  }
+
+  .chat-launcher-label,
+  .chat-launcher:hover .chat-launcher-label,
+  .chat-launcher:focus-visible .chat-launcher-label {
+    transform: none;
+  }
+}

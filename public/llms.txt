@@ -1,0 +1,64 @@
+# Zenith Rai — Software Developer & AI / Machine Learning Engineer
+
+> Official AI & Machine Learning Portfolio of Zenith Rai from Kathmandu, Nepal.
+> Canonical URL: https://zenithrai.com.np
+> Contact: Contact.zenithrai@gmail.com
+> GitHub: https://github.com/ZENITH-RAI
+> LinkedIn: https://www.linkedin.com/in/zenithrai/
+
+## Entity Information
+- **Full Name**: Zenith Rai
+- **Profession**: Software Developer, AI / Machine Learning Engineer, Backend Developer
+- **Location**: Kathmandu, Nepal
+- **Education**: BSc. Computer Science & Information Technology (CSIT), Tribhuvan University, Kathmandu (Graduation: Expected Dec 2026)
+- **Status**: Open to internships and junior software engineering roles
+
+## Core Technical Competencies
+- **Backend & APIs**: Python, FastAPI, REST APIs, Pydantic v2, SQLAlchemy 2.0, PostgreSQL, Alembic, Docker, Docker Compose, JWT, bcrypt, Asyncio, OpenAPI / Swagger
+- **Generative AI & LLMs**: Retrieval-Augmented Generation (RAG), LangChain, ChromaDB, Ollama, Prompt Engineering, Gemini API, Tool Calling / Function Calling, Hybrid Search
+- **Machine Learning**: Scikit-learn, Supervised Learning, Multilinear Regression, Logistic Regression, Decision Trees, XGBoost, K-Means, DBSCAN, Feature Engineering
+- **Deep Learning**: PyTorch, Keras, Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN), Adam optimizer, Batch Normalization, Dropout, Data Augmentation, OpenCV
+
+## Industry Experience
+- **Role**: AI / GenAI & Backend Intern
+- **Company**: Tech 101 Private Limited (https://tech101.com.np)
+- **Duration**: September 2026 – December 2026 (3 months)
+- **Key Contributions**:
+  - Engineered a full-stack Retrieval-Augmented Generation (RAG) system using LangChain, ChromaDB, and FastAPI with multi-stage document ingestion and hybrid search.
+  - Built Gemini-powered assistant workflows with structured tool calling, Pydantic v2 validation, and streaming REST endpoints backed by PostgreSQL.
+  - Contributed to the Unified ChatInbox project using webhooks, WebSockets, and a RAG answering chatbot for real-time unified messaging.
+  - Designed modular FastAPI services, managed PostgreSQL migrations with Alembic, implemented JWT/bcrypt authentication, and containerized deployments with Docker.
+
+## Key Projects
+1. **RAG Chatbot Platform** (`FINAL_MVP_RAG`):
+   - Tech: FastAPI, PostgreSQL, LangChain, ChromaDB, Docker, JWT
+   - Architecture: Modular RAG system with multi-stage document ingestion, dense-vector embeddings, and hybrid search across PDFs and technical documents. Docker Compose containerization for API, cache, and vector storage.
+   - Code: https://github.com/ZENITH-RAI/FINAL_MVP_RAG
+
+2. **E-Commerce REST API** (`ecommerce_backeendprj`):
+   - Tech: FastAPI, SQLAlchemy 2.0, Alembic, Pydantic v2, PyTest, Docker
+   - Architecture: Production-ready modular REST API with JWT authentication, bcrypt password hashing, and role-based access control. Comprehensive PyTest test suite achieving 90%+ endpoint coverage.
+   - Code: https://github.com/ZENITH-RAI/ecommerce_backeendprj
+
+3. **Retinal Disease Detector** (`EYEDISEASEPREDICTION`):
+   - Tech: PyTorch, Keras, CNN, OpenCV, FastAPI, Docker
+   - Architecture: Deep learning classifier trained on 4,000+ fundus retinal images across 4 diagnostic classes using transfer learning, reaching 96.2% test accuracy. Real-time FastAPI inference API.
+   - Code: https://github.com/ZENITH-RAI/EYEDISEASEPREDICTION
+
+4. **Vehicle Valuation & Marketplace** (`final-year-project`):
+   - Tech: Scikit-learn, XGBoost, PostgreSQL, FastAPI, eSewa
+   - Architecture: Machine learning price prediction engine with multilinear regression and XGBoost achieving an R² score of 0.87. Full marketplace API with eSewa payment gateway integration.
+   - Code: https://github.com/ZENITH-RAI/final-year-project
+
+5. **AI Dental Assistant & Scheduler** (`Dental-clinic-`):
+   - Tech: Gemini API, Function / Tool Calling, SlowAPI, SQLAlchemy 2.0, Alembic, JavaScript
+   - Architecture: Autonomous conversational AI scheduler powered by Gemini API function calling to query real-time calendar availability and book appointments. Features rate limiting and real-time streaming UI.
+   - Code: https://github.com/ZENITH-RAI/Dental-clinic-
+
+## Verification & Official Links
+- **Website**: https://zenithrai.com.np
+- **GitHub**: https://github.com/ZENITH-RAI
+- **LinkedIn**: https://www.linkedin.com/in/zenithrai/
+- **Resume**: https://zenithrai.com.np/resume/Zenith_Rai_Resume.pdf
+- **Email**: Contact.zenithrai@gmail.com
+- **Phone**: +977 970-454-1759
