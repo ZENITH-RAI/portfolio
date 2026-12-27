@@ -109,7 +109,7 @@ export default function App() {
         <div className="mx-auto max-w-3xl">
           <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-4 py-1.5 text-sm">
             <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-emerald-500" />
-            Open to internships & junior roles
+            Open to Junior roles
           </p>
           <h1 className="mt-6 text-6xl font-bold leading-[0.95] tracking-tight text-slate-900 sm:text-8xl">
             Zenith <span className="text-indigo-600">Rai</span>
